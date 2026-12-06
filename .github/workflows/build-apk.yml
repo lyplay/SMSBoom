@@ -29,15 +29,14 @@ jobs:
     - name: Install system dependencies
       run: |
         sudo apt-get update
-        sudo apt-get install -y \
-          build-essential git ffmpeg pkg-config \
-          libffi-dev libssl-dev zlib1g-dev libjpeg-dev \
-          libfreetype6-dev liblcms2-dev libopenjp2-7-dev \
-          libtiff5-dev libsdl2-dev libsdl2-image-dev \
-          libsdl2-mixer-dev libsdl2-ttf-dev libportmidi-dev \
-          libfreeimage-dev libgstreamer1.0-dev \
-          gstreamer1.0-plugins-base gstreamer1.0-plugins-good \
-          autoconf automake libtool
+        sudo apt-get install -y build-essential git \
+          libffi-dev libssl-dev zlib1g-dev \
+          libjpeg-dev libfreetype6-dev liblcms2-dev \
+          libopenjp2-7-dev libtiff5-dev \
+          libsdl2-dev libsdl2-image-dev \
+          libsdl2-mixer-dev libsdl2-ttf-dev \
+          libportmidi-dev libfreeimage-dev \
+          autoconf automake libtool pkg-config
 
     - name: Install Python build dependencies
       run: |
